@@ -59,8 +59,8 @@ const translations = {
     "completedProjects": "Dự án hoàn thành",
     "masteredTechnologies": "Công nghệ thành thạo",
     "projectLink": "Xem dự án",
-    "portfolioLoading": "Đang tải dữ liệu portfolio…",
-    "portfolioError": "Chưa tải được dữ liệu portfolio.",
+    "portfolioLoading": "Đang tải dữ liệu CV…",
+    "portfolioError": "Chưa tải được dữ liệu CV.",
     "retry": "Thử lại",
     "noProjects": "Chưa có dự án để hiển thị.",
     "contactUnavailable": "Hiện chưa có kênh liên hệ công khai.",
@@ -73,7 +73,7 @@ const translations = {
     "backToTop": "Về đầu trang",
     "portrait": "Ảnh đại diện của TanDP",
     "heroRole": "Frontend Developer",
-    "copyright": "© 2025 TanDP Devfolio. Đã đăng ký bản quyền.",
+    "copyright": "© 2025 TanDP. Đã đăng ký bản quyền.",
     "contactLoading": "Đang tải thông tin liên hệ…"
   },
   "en": {
@@ -135,8 +135,8 @@ const translations = {
     "completedProjects": "Completed Projects",
     "masteredTechnologies": "Mastered Technologies",
     "projectLink": "View Project",
-    "portfolioLoading": "Loading portfolio data…",
-    "portfolioError": "Portfolio data could not be loaded.",
+    "portfolioLoading": "Loading CV data…",
+    "portfolioError": "CV data could not be loaded.",
     "retry": "Try again",
     "noProjects": "No projects to display yet.",
     "contactUnavailable": "There are currently no public contact channels.",
@@ -149,7 +149,7 @@ const translations = {
     "backToTop": "Back to top",
     "portrait": "TanDP’s avatar",
     "heroRole": "Frontend Developer",
-    "copyright": "© 2025 TanDP Devfolio. All rights reserved.",
+    "copyright": "© 2025 TanDP. All rights reserved.",
     "contactLoading": "Loading contact information…"
   }
 };

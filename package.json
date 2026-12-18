@@ -1,7 +1,7 @@
 {
   "name": "devfolio",
   "version": "1.0.0",
-  "description": "Personal portfolio website with modern design and dark mode",
+  "description": "Personal CV website for TanDP",
   "main": "index.html",
   "scripts": {
     "build": "tsc && node build-translations.cjs && tailwindcss -i ./tailwind.input.css -o ./tailwind.css --minify",
@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "keywords": [
-    "portfolio",
+    "cv",
     "typescript",
     "tailwind",
     "dark-mode"

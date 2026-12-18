@@ -1,6 +1,6 @@
-# 🚀 Devfolio - Personal Portfolio Website
+# CV cá nhân của TanDP
 
-Một trang web portfolio cá nhân hiện đại với thiết kế đẹp mắt, dark mode và các hiệu ứng animation mượt mà.
+CV trực tuyến của TanDP, Frontend Developer. Trang trình bày kinh nghiệm làm việc, kỹ năng, học vấn, các dự án đã tham gia và thông tin liên hệ.
 
 ## ✨ Tính năng
 
@@ -31,7 +31,7 @@ Devfolio/
 ├── translations.js         # Bản dịch và dữ liệu đi kèm cho file://
 ├── tailwind.input.css      # Đầu vào Tailwind CLI
 ├── tailwind.css            # CSS Tailwind tạo khi build
-├── data.json               # Portfolio data
+├── data.json               # Dữ liệu CV
 ├── tsconfig.json           # TypeScript configuration
 ├── package.json            # Project dependencies
 ├── README.md               # Project documentation
@@ -81,7 +81,7 @@ Chạy lại `npm run build` sau khi sửa bản dịch hoặc cần cập nhậ
 
 ### Cập nhật data
 
-Chỉnh sửa file `data.json` để thay đổi nội dung portfolio:
+Chỉnh sửa file `data.json` để thay đổi nội dung CV:
 
 - Thông tin cá nhân
 - Skills
