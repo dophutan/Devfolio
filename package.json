@@ -1,0 +1,26 @@
+{
+  "name": "devfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website with modern design and dark mode",
+  "main": "index.html",
+  "scripts": {
+    "build": "tsc && node build-translations.cjs && tailwindcss -i ./tailwind.input.css -o ./tailwind.css --minify",
+    "watch": "node build-translations.cjs && tsc --watch",
+    "dev": "python3 -m http.server 8000",
+    "watch:css": "tailwindcss -i ./tailwind.input.css -o ./tailwind.css --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "portfolio",
+    "typescript",
+    "tailwind",
+    "dark-mode"
+  ],
+  "author": "TanDP",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/cli": "4.2.2",
+    "tailwindcss": "4.2.2",
+    "typescript": "^5.0.0"
+  }
+}
